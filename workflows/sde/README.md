@@ -15,6 +15,8 @@ TODO
 * <todo: consider, first Rust environment, rust hello world, deploy executable to RPi z2w, Arduino, >
 * <todo: consider, explore how to create a AGW C/C++ env specifically tailored to AGW PMS sensor project, >
 * <todo: consider, other sanbox dev env tools, Python .venv + pip, ... >
+* <todo: consider, listing of Ubuntu options for sandboxed envs, multipass, workshop, lxd, workshop, docker, libvert, systemd-nspawn, podman, proxmox ve, incus, wikipedia list link? >
+* <todo: consider, table of AGW project sandboxed envs, likely: workshop, ldx, multipass, another? pros cons, use case, . Is docker worth considering why &  why not >
 
 DONE
 * <done: consider, intent to commit >
@@ -24,6 +26,7 @@ DONE
 * LXD, [WS](https://canonical.com/lxd/docs/latest/), Ubuntu, required for Workshop, system container and virtual machine manager, 
 * Workshop, [WS](https://ubuntu.com/workshop), Ubuntu, sandboxed dev env's using lxd
 * Workshop, SDKcraft, explanation [WS](https://ubuntu.com/workshop/docs/explanation/sdks/concepts/), github [GH](https://github.com/canonical/sdkcraft), Ubuntu, complex workshop distributions and management, consistent dev envs across teams, seperate snap install
+* Multipass, [WS](https://canonical.com/multipass), lightwieght corss platform tool to launch manage virtual machines, distinct kernel, kernal not shared with host OS, 
 
 ## Output
 Sandboxed development environment for Ubuntu and other linux distro's
