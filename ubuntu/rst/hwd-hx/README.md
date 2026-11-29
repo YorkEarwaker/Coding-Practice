@@ -1,6 +1,6 @@
 # Hello world helix hwd-hx
 
-First hello world project using the helix text editor with rust using rust-analyzer SLP
+First hello world project using the helix text editor with rust using rust-analyzer LSP.
 
 stub.
 
@@ -55,3 +55,4 @@ Docs
 
 Wiki
 * helix, [GH](https://github.com/helix-editor/helix/wiki)
+
