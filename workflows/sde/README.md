@@ -16,17 +16,17 @@ TODO
 * <todo: consider, other sanbox dev env tools, Python .venv + pip, ... >
 * <todo: consider, listing of Ubuntu options for sandboxed envs, multipass, workshop, lxd, workshop, docker, libvert, systemd-nspawn, podman, proxmox ve, incus, wikipedia list link? >
 * <todo: consider, table of AGW project sandboxed envs, likely: workshop, lxd, multipass, another? pros cons, use case, >
-* <todo: consider, linux containers community ecosystem, for non Ubuntu distros, it may be better investing time in this stack, as a replacement or in combination with Ubuntu ecosystem, >
+* <todo: consider, linux containers community ecosystem, default for non Ubuntu distros, it may be better investing time in this stack, as a replacement or in combination with Ubuntu ecosystem, >
 
 DONE
 * <done: consider, intent to commit >
 * <done: consider, yes, is docker worth considering, what different use cases to they support, that is containerisation in production as oppposed to sandboxed dev test qa envs, docker likely yes for application containers, >
-* <done: consider, no, is kuberneties worth considering, kuberneties is orchestration scope and likely not for dev env sandboxed environments, different use case, >
+* <done: consider, no, is kuberneties worth considering, kuberneties is orchestration scope and likely not for dev env sandboxed environments, different use case, not at this point too much overhead for this use case, >
 
 ## Libs
 
 ### Community ecosystem - foss
-* Linux containers, [WS](https://linuxcontainers.org/), non Ubuntu distros, 
+* Linux containers, [WS](https://linuxcontainers.org/), default for non Ubuntu distros, 
 * Incus, container and virtual machine manager, fork of LXD, divereged seperate product
 * IncusOS, 
 * LXC, 
@@ -40,7 +40,7 @@ System container - OS full linux box
 Sandboxed dev envs
 * Workshop, [WS](https://ubuntu.com/workshop), Ubuntu, sandboxed dev env's using lxd
 * Workshop, SDKcraft, explanation [WS](https://ubuntu.com/workshop/docs/explanation/sdks/concepts/), github [GH](https://github.com/canonical/sdkcraft), Ubuntu, complex workshop distributions and management, consistent dev envs across teams, seperate snap install
-* Raspberry Pi OS Snap for Ubuntu Workshop, [WS](https://forums.raspberrypi.com/viewtopic.php?t=401344#p2390640)
+* Raspberry Pi OS Snap for Ubuntu Workshop, [WS](https://forums.raspberrypi.com/viewtopic.php?t=401344#p2390640), they probably won't see linux container community, notwithstanding close ties with Canonical/Ubuntu ecosystem
 
 Virtual machine - 
 * Multipass, [WS](https://canonical.com/multipass), lightwieght corss platform tool to launch manage virtual machines, distinct kernel, kernal not shared with host OS, 
