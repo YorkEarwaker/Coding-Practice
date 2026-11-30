@@ -9,6 +9,13 @@ See also
 Objectives
 * Discrete environments for AGW project kinds
 
+Comments
+* For AGW kit Ubuntu stack if AGW goes with Ubuntu server in production as first class, and Ubuntu Core as first class IoT, 
+* For AGW contributers decide on case by case basis? Don't want be over prescriptive and put people off but need to maintain coherence? ponder more,
+* For AGW 'staff' (if any ever materilize) then if AGW goes with Ubuntu the Ubuntu stack
+* The linux community divergence to linuxcontainer.org Incus etal is a concern, not sure how that affects things for future proofing,
+* Keep it simple, don't get lost in analysis paralysis, 
+
 ## Status
 TODO
 * <todo: consider, first Rust environment, rust hello world, deploy executable to RPi z2w, Arduino, >
@@ -47,10 +54,16 @@ Virtual machine -
 
 ### Third party ecosystems - foss
 Application container - single process application, rest, microservices, 
-* Docker Engine + CLI (docker build, docker run, docker compose)
+* Docker Engine + CLI (docker build, docker run, docker compose), legacy defacto
+* Podman, skills transfer to containerd/K8s production, podman-build wrapper to buildah, fully foss, AGW first class
+* containerd, production runtime K8s nodes, local K8s cluster (kind/minikube) to understand under hood stuff, fully foss, AGW first class, <todo: consider, Ubuntu containerd options for eval with K8s local host clusder >
+* containerd cli client tools, `ctr` debugging only, `nerdctl` general purpose, `crictl` K8s CRI debugging, likely nerdclt closesest thing to docker compatible ctl, 
 
 Image builder - 
 * Buildah, OCI image building, to run on containerd, CRI-O, Podman, runc, 
+
+Standards
+* OCI image format, 
 
 ## Output
 Sandboxed development environment for Ubuntu and other linux distro's
@@ -251,9 +264,13 @@ installed:          6.9-bf243da               (40916)  128MB -
 
 ## References
 
-* Sandbox (computing)
-* Containers, application, Docker, process containers, 
-* Containers, system, LDX
+* Sandbox (computing), [WP](https://en.wikipedia.org/wiki/Sandbox_(software_development)), software development, 
+* Containerization (computing), [WP](https://en.wikipedia.org/wiki/Containerization_(computing))
+* Containers, application, Docker, Podman, containerd, process containers,
+* Containers, system, LXD, LXC, operating system containers, 
+* Virtualization, application, [WP](https://en.wikipedia.org/wiki/Application_virtualization), 
+* Virtualization, system, 
+* Comparison of platform virtualization software [WP](https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software)
 
 Workshop - docs
 * Workshop [WS](https://ubuntu.com/workshop/docs/), Docs, home
@@ -262,6 +279,4 @@ Workshop - docs
 
 News Papers
 * LXD vs Docker,[WS](https://ubuntu.com/blog/lxd-vs-docker), 31 March 2022, Miona Aleksic, Ubuntu
-
-
-
+* What are Linux containers?, [WS](https://ubuntu.com/blog/what-are-linux-containers), 15 March 2022, Miona Aleksic, Ubuntu
