@@ -3,7 +3,6 @@
 Stand alone environments tailored for a specific use case. 
 
 See also
-* Raspberry Pi OS Snap for Ubuntu Workshop, [WS](https://forums.raspberrypi.com/viewtopic.php?t=401344#p2390640)
 
 ## Notes
 
@@ -16,17 +15,42 @@ TODO
 * <todo: consider, explore how to create a AGW C/C++ env specifically tailored to AGW PMS sensor project, >
 * <todo: consider, other sanbox dev env tools, Python .venv + pip, ... >
 * <todo: consider, listing of Ubuntu options for sandboxed envs, multipass, workshop, lxd, workshop, docker, libvert, systemd-nspawn, podman, proxmox ve, incus, wikipedia list link? >
-* <todo: consider, table of AGW project sandboxed envs, likely: workshop, ldx, multipass, another? pros cons, use case, . Is docker worth considering why &  why not >
+* <todo: consider, table of AGW project sandboxed envs, likely: workshop, lxd, multipass, another? pros cons, use case, >
+* <todo: consider, linux containers community ecosystem, for non Ubuntu distros, it may be better investing time in this stack, as a replacement or in combination with Ubuntu ecosystem, >
 
 DONE
 * <done: consider, intent to commit >
+* <done: consider, yes, is docker worth considering, what different use cases to they support, that is containerisation in production as oppposed to sandboxed dev test qa envs, docker likely yes for application containers, >
+* <done: consider, no, is kuberneties worth considering, kuberneties is orchestration scope and likely not for dev env sandboxed environments, different use case, >
 
 ## Libs
 
+### Community ecosystem - foss
+* Linux containers, [WS](https://linuxcontainers.org/), non Ubuntu distros, 
+* Incus, container and virtual machine manager, fork of LXD, divereged seperate product
+* IncusOS, 
+* LXC, 
+* LXCFS, 
+* Distrobuilder, 
+
+### Ubuntu ecosystem - foss
+System container - OS full linux box
 * LXD, [WS](https://canonical.com/lxd/docs/latest/), Ubuntu, required for Workshop, system container and virtual machine manager, 
+
+Sandboxed dev envs
 * Workshop, [WS](https://ubuntu.com/workshop), Ubuntu, sandboxed dev env's using lxd
 * Workshop, SDKcraft, explanation [WS](https://ubuntu.com/workshop/docs/explanation/sdks/concepts/), github [GH](https://github.com/canonical/sdkcraft), Ubuntu, complex workshop distributions and management, consistent dev envs across teams, seperate snap install
+* Raspberry Pi OS Snap for Ubuntu Workshop, [WS](https://forums.raspberrypi.com/viewtopic.php?t=401344#p2390640)
+
+Virtual machine - 
 * Multipass, [WS](https://canonical.com/multipass), lightwieght corss platform tool to launch manage virtual machines, distinct kernel, kernal not shared with host OS, 
+
+### Third party ecosystems - foss
+Application container - single process application, rest, microservices, 
+* Docker Engine + CLI (docker build, docker run, docker compose)
+
+Image builder - 
+* Buildah, OCI image building, to run on containerd, CRI-O, Podman, runc, 
 
 ## Output
 Sandboxed development environment for Ubuntu and other linux distro's
@@ -228,8 +252,16 @@ installed:          6.9-bf243da               (40916)  128MB -
 ## References
 
 * Sandbox (computing)
+* Containers, application, Docker, process containers, 
+* Containers, system, LDX
 
 Workshop - docs
 * Workshop [WS](https://ubuntu.com/workshop/docs/), Docs, home
 * How to troubleshoot Workshop, [WS](https://ubuntu.com/workshop/docs/how-to/fix-workshops/fix-installation/)
 * ...
+
+News Papers
+* LXD vs Docker,[WS](https://ubuntu.com/blog/lxd-vs-docker), 31 March 2022, Miona Aleksic, Ubuntu
+
+
+
