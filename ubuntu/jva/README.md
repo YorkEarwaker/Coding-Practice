@@ -2,16 +2,24 @@
 
 Java development environment
 
-## TODO
+## Notes
+
+Objectives
+* Dev setup for AGW project host machine local host
+* other use cases? workshop lxd here too sandboxed envs? 
+
+## Status
+TODO
 * <todo; consider, test which jvm installed by default if any, >
 
+DONE
 
 ## Output
 
 ### Installing
 * each installed version has it's own directory in `/usr/lib/jvm`
 * e.g. /usr/lib/jvm/java-17-openjdk-amd64,
-* symlinks 
+* symlinks /usr/bin/java and /user/bin/javac
 ```
 sudo apt install openjdk-17-jdk
 sudo apt install openjdk-21-jdk
