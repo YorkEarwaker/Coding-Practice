@@ -38,6 +38,22 @@ $ git commit -m "git local learning"
 $ git push origin
 ```
 
+### Troubleshooting
+
+Manual deletion instead of via local git repo instance
+* Manually delete a file via the GitHub gui
+* Use `rm -rf my_dir/` instead of using git to wrap it `git rm -rf my_dir/`
+* Delete something via the file system interface 
+* Ends with local repo and remote repo out of sinc, whereever the manual intervention
+* Similar things have happend twice the local git remote GitHub with similar advice
+* Not quite bottomed this out yet so wip, take with a pinch of salt
+```
+$ status
+$ git branch -vv
+$ git restore hwd/hello_world.long-type-8085322248502487749.txt
+$ git pull --rebase origin main
+$ git push origin main
+```
 ## References
 
 Git docs
