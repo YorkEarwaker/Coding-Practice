@@ -48,7 +48,7 @@ Manual deletion instead of via local git repo instance
 * Similar things have happend twice the local git remote GitHub with similar advice
 * Not quite bottomed this out yet so wip, take with a pinch of salt
 ```
-$ status
+$ git status
 $ git branch -vv
 $ git restore hwd/hello_world.long-type-8085322248502487749.txt
 $ git pull --rebase origin main
